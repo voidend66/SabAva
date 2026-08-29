@@ -1,0 +1,59 @@
+<svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bookCoverGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stopColor="#FFA6C9" />
+      <stop offset="50%" stopColor="#FF77A9" />
+      <stop offset="100%" stopColor="#E0437B" />
+    </linearGradient>
+    <linearGradient id="headbandGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stopColor="#FF94BC" />
+      <stop offset="50%" stopColor="#FF6B9D" />
+      <stop offset="100%" stopColor="#D8286A" />
+    </linearGradient>
+    <linearGradient id="heartGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stopColor="#D81B60" />
+      <stop offset="100%" stopColor="#880E4F" />
+    </linearGradient>
+  </defs>
+
+  <!-- Sound Waves & Musical Particles -->
+  <path d="M48 28 C45 28 43 25 43 22 M40 33 C37 33 34 29 34 24" stroke="#FFA6C9" stroke-width="2.5" stroke-linecap="round" opacity="0.8" />
+  <path d="M72 28 C75 28 77 25 77 22 M80 33 C83 33 86 29 86 24" stroke="#FFA6C9" stroke-width="2.5" stroke-linecap="round" opacity="0.8" />
+
+  <!-- Floating Musical Notes -->
+  <g fill="#FF6584" opacity="0.95">
+    <circle cx="56" cy="31" r="2.8" />
+    <circle cx="66" cy="27" r="2.8" />
+    <path d="M58 31 L58 19 L68 15 L68 27 L66 27 L66 18 L58 21 Z" />
+    <path d="M58 24 L68 20" stroke="#FF6584" stroke-width="2.2" stroke-linecap="round" />
+  </g>
+
+  <!-- Headphone Arch / Band -->
+  <path d="M26 62 C26 30 40 16 60 16 C80 16 94 30 94 62" stroke="url(#headbandGrad)" stroke-width="8" stroke-linecap="round" />
+  <!-- Headphone Cushion Pad Top -->
+  <path d="M45 16 C50 14 70 14 75 16" stroke="#FFB6D0" stroke-width="5" stroke-linecap="round" />
+
+  <!-- Open Story Book Base -->
+  <g>
+    <path d="M60 48 L60 88 C48 83 36 84 28 89 L28 52 C36 47 48 45 60 48 Z" fill="#FFF2F7" stroke="#FF77A9" stroke-width="2.5" stroke-linejoin="round" />
+    <path d="M60 48 L60 88 C72 83 84 84 92 89 L92 52 C84 47 72 45 60 48 Z" fill="#FFF2F7" stroke="#FF77A9" stroke-width="2.5" stroke-linejoin="round" />
+    <path d="M26 53 C35 48 48 47 60 50 C72 47 85 48 94 53 L94 92 C85 87 72 86 60 89 C48 86 35 87 26 92 Z" fill="url(#bookCoverGrad)" stroke="#C2185B" stroke-width="2" stroke-linejoin="round" />
+    <path d="M60 50 L60 88 C49 84 38 85 30 89 L30 54 C38 50 49 48 60 50 Z" fill="#FFFFFF" />
+    <path d="M60 50 L60 88 C71 84 82 85 90 89 L90 54 C82 50 71 48 60 50 Z" fill="#FFFFFF" />
+    <path d="M60 50 L60 89" stroke="#E0437B" stroke-width="2.5" stroke-linecap="round" />
+  </g>
+
+  <!-- Left Headphone Earpad Cushion -->
+  <g>
+    <rect x="16" y="48" width="20" height="34" rx="10" fill="#FF94BC" stroke="#D81B60" stroke-width="3" />
+    <rect x="21" y="52" width="11" height="26" rx="5.5" fill="#FFAEC8" />
+    <path d="M26.5 63 C26.5 61 24.5 59.5 23 61 C21.5 59.5 19.5 61 19.5 63 C19.5 65.5 23 68 23 68 C23 68 26.5 65.5 26.5 63 Z" fill="url(#heartGrad)" />
+  </g>
+
+  <!-- Right Headphone Earpad Cushion -->
+  <g>
+    <rect x="84" y="48" width="20" height="34" rx="10" fill="#FF94BC" stroke="#D81B60" stroke-width="3" />
+    <rect x="88" y="52" width="11" height="26" rx="5.5" fill="#FFAEC8" />
+    <path d="M100.5 63 C100.5 61 98.5 59.5 97 61 C95.5 59.5 93.5 61 93.5 63 C93.5 65.5 97 68 97 68 C97 68 100.5 65.5 100.5 63 Z" fill="url(#heartGrad)" />
+  </g>
+</svg>

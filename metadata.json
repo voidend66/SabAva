@@ -1,0 +1,6 @@
+{
+  "name": "صباآوا - کتاب صوتی کودکان | Sabava Audiobooks",
+  "description": "صباآوا؛ سرزمین قصه‌های صوتی کودکان با قصه صوتی اختصاصی، تایمر خواب آرامش‌بخش، تقویت خلاقیت و محیط ۱۰۰٪ امن کودک",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
