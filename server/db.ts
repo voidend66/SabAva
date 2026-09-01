@@ -181,9 +181,12 @@ function initSchema(db: Database) {
     ]);
     db.run("INSERT OR REPLACE INTO storage_config (key, value, updated_at) VALUES (?, ?, ?)", [
       'server_port',
-      '8087',
+      '8081',
       now
     ]);
+  } else {
+    // If it was previously set to 8087, update default to 8081
+    db.run("UPDATE storage_config SET value = '8081' WHERE key = 'server_port' AND value = '8087'");
   }
 
   // Insert Default Admin if no admin exists

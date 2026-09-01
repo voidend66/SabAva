@@ -32,9 +32,9 @@ async function startServer() {
   app.get('/api/health', (req, res) => {
     res.json({
       status: 'ok',
-      service: 'Sabava Kids Audiobooks Raspberry Pi Server',
+      service: 'Sabava Kids Audiobooks Server',
       timestamp: new Date().toISOString(),
-      rpi_port: process.env.RPI_PORT || '8087'
+      server_port: process.env.PORT || '8081'
     });
   });
 
@@ -58,7 +58,7 @@ async function startServer() {
 
   app.listen(PORT, '0.0.0.0', () => {
     console.log(`[Sabava Server] Running on http://0.0.0.0:${PORT}`);
-    console.log(`[Sabava Server] Configured for Raspberry Pi deployment on port 8087`);
+    console.log(`[Sabava Server] Configured standalone port: 8081`);
   });
 }
 

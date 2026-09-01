@@ -102,7 +102,7 @@ export const AdminPanel: React.FC<AdminPanelProps> = ({
   const [editRoot, setEditRoot] = useState('');
   const [editAudio, setEditAudio] = useState('');
   const [editImages, setEditImages] = useState('');
-  const [editPort, setEditPort] = useState('8087');
+  const [editPort, setEditPort] = useState('8081');
 
   useEffect(() => {
     if (isOpen) {
@@ -156,7 +156,7 @@ export const AdminPanel: React.FC<AdminPanelProps> = ({
         setEditRoot(cfgData.root);
         setEditAudio(cfgData.audio);
         setEditImages(cfgData.images);
-        setEditPort(cfgData.port || '8087');
+        setEditPort(cfgData.port || '8081');
       }
       setAudiobooks(booksData);
       setUsers(usersData);
@@ -582,7 +582,7 @@ export const AdminPanel: React.FC<AdminPanelProps> = ({
 
                   <div className="flex flex-wrap items-center justify-between gap-3 pt-2 border-t border-white/10">
                     <div className="text-xs text-white/70">
-                      آدرس دسترسی در شبکه محلی: <code className="bg-black/50 text-pink-300 px-2 py-0.5 rounded font-mono">http://localhost:8087</code>
+                      آدرس دسترسی در شبکه محلی: <code className="bg-black/50 text-pink-300 px-2 py-0.5 rounded font-mono">http://localhost:8081</code>
                     </div>
                     <a
                       href="/api/admin/db/export"
@@ -807,7 +807,7 @@ export const AdminPanel: React.FC<AdminPanelProps> = ({
                       required
                       value={editPort}
                       onChange={(e) => setEditPort(e.target.value)}
-                      placeholder="8087"
+                      placeholder="8081"
                       className="w-full max-w-xs px-3.5 py-2.5 rounded-xl bg-white/10 border border-white/15 focus:border-pink-400 focus:outline-none text-xs text-white font-mono text-center"
                     />
                   </div>
@@ -1260,7 +1260,7 @@ export const AdminPanel: React.FC<AdminPanelProps> = ({
             {activeTab === 'server_guide' && (
               <div className="space-y-4 max-w-2xl text-xs text-white/90 leading-relaxed">
                 <div className="p-4 rounded-2xl bg-slate-950 border border-white/15 space-y-2">
-                  <h4 className="text-sm font-black text-pink-300">مراحل راه‌اندازی و اجرای دائمی سرور با پورت 8087</h4>
+                  <h4 className="text-sm font-black text-pink-300">مراحل راه‌اندازی و اجرای دائمی سرور با پورت 8081</h4>
                   <p className="text-white/70">
                     برای اجرای دائمی برنامه در پس‌زمینه سرور لینوکس به صورت اتوماتیک در زمان بوت:
                   </p>
@@ -1273,8 +1273,8 @@ export const AdminPanel: React.FC<AdminPanelProps> = ({
                   <p className="text-white/60 mt-3"># ۲. مانت کردن هارد اکسترنال USB (در صورت استفاده):</p>
                   <p className="text-cyan-300">sudo mkdir -p /media/storage/EXTERNAL_HDD</p>
                   <p className="text-cyan-300">sudo mount /dev/sda1 /media/storage/EXTERNAL_HDD</p>
-                  <p className="text-white/60 mt-3"># ۳. اجرای مستقیم روی پورت 8087:</p>
-                  <p className="text-emerald-300">PORT=8087 npm start</p>
+                  <p className="text-white/60 mt-3"># ۳. اجرای مستقیم روی پورت 8081:</p>
+                  <p className="text-emerald-300">PORT=8081 npm start</p>
                 </div>
 
                 <div className="p-4 rounded-2xl bg-white/5 border border-white/10 space-y-2">

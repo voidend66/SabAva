@@ -18,7 +18,7 @@ export async function getStoragePaths() {
   const root = rootConfig?.value || DEFAULT_STORAGE_ROOT;
   const audio = audioConfig?.value || path.join(root, 'audio');
   const images = imagesConfig?.value || path.join(root, 'images');
-  const port = portConfig?.value || '8087';
+  const port = portConfig?.value || '8081';
 
   // Ensure directories exist (Auto-create if not present)
   try {

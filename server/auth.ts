@@ -2,7 +2,7 @@ import { Request, Response, NextFunction } from 'express';
 import jwt from 'jsonwebtoken';
 import { getDb, queryOne } from './db.js';
 
-const JWT_SECRET = process.env.JWT_SECRET || 'sabava_rpi_secure_key_8087_2026';
+const JWT_SECRET = process.env.JWT_SECRET || 'sabava_secure_secret_key_8081';
 
 export interface AuthUser {
   id: string;
