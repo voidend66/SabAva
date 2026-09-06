@@ -6,9 +6,14 @@ import { router as apiRouter } from './server/routes.js';
 import { getDb } from './server/db.js';
 import { getStoragePaths } from './server/storage.js';
 
-// Resolve directory name
-const __filename = fileURLToPath(import.meta.url);
-const __dirname = path.dirname(__filename);
+// Safe resolution of filename and directory name for both ESM (dev) and CJS (production build)
+const currentFilename = typeof import.meta?.url === 'string'
+  ? fileURLToPath(import.meta.url)
+  : (typeof __filename !== 'undefined' ? __filename : process.cwd());
+
+const currentDirname = typeof __dirname !== 'undefined'
+  ? __dirname
+  : path.dirname(currentFilename);
 
 async function startServer() {
   const app = express();
